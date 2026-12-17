@@ -2,6 +2,9 @@
 
 Développe un bot capable d'affronter le boss dans une partie de pierre-feuille-ciseaux. Le client JavaScript communique avec le serveur du challenge.
 
+## Strat du bot
+le bot prévoit le prochain signe du boss à partir de son dernier coup et joue ce qui le bat. Il évite de rejouer son propre dernier signe. Si le dernier coup du boss est inconnu, il joue au hasard.
+
 ## Règles du jeu
 
 - Les trois signes sont `rock` (pierre), `paper` (feuille) et `scissors` (ciseaux).
